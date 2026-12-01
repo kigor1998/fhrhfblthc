@@ -935,7 +935,7 @@
       "ramping damage",
       "bigger mag"
     ],
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1784,7 +1784,7 @@
       "more reload",
       "scoped"
     ],
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -14277,7 +14277,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-hotel-keycard-no-311.webp",
-    "price": 1.48,
+    "price": 2.48,
     "variant_name": []
   },
   {
