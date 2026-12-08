@@ -10570,7 +10570,7 @@
     "item_type": "Stencil",
     "rarity": "Uncommon",
     "value": 5000,
-    "stack_size": null,
+    "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/golden-olive-stencil.png",
     "variant_name": []
@@ -12109,7 +12109,7 @@
     "item_type": "Stencil",
     "rarity": "Epic",
     "value": 5000,
-    "stack_size": null,
+    "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/malocchio-stencil.png",
     "variant_name": []
@@ -16156,7 +16156,7 @@
     "item_type": "Stencil",
     "rarity": "Legendary",
     "value": 5000,
-    "stack_size": null,
+    "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/sundog-stencil.png",
     "variant_name": []
@@ -16433,7 +16433,7 @@
     "item_type": "Stencil",
     "rarity": "Epic",
     "value": 5000,
-    "stack_size": null,
+    "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/taurus-stencil.png",
     "variant_name": []
