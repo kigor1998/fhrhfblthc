@@ -1805,6 +1805,18 @@
     "variant_name": []
   },
   {
+    "id": "anchor-beard-facial-hair",
+    "name": "Anchor Beard (Facial Hair)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/anchor-beard-facial-hair.webp",
+    "variant_name": []
+  },
+  {
     "id": "anchor-outfit",
     "name": "Anchor (Outfit)",
     "name_ru": "",
@@ -2780,6 +2792,18 @@
     "variant_name": []
   },
   {
+    "id": "bell-bearer-raider-tool",
+    "name": "Bell Bearer (Raider Tool)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/bell-bearer-raider-tool.webp",
+    "variant_name": []
+  },
+  {
     "id": "bent-clothes-hanger",
     "name": "Bent Clothes Hanger",
     "name_ru": "",
@@ -3595,6 +3619,18 @@
     "variant_name": []
   },
   {
+    "id": "caesar-cut-hair",
+    "name": "Caesar Cut (Hair)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/caesar-cut-hair.webp",
+    "variant_name": []
+  },
+  {
     "id": "cafeteria-table-design",
     "name": "Cafeteria Table Design",
     "name_ru": "Схема стола в столовой",
@@ -3816,6 +3852,18 @@
     "variant_name": []
   },
   {
+    "id": "cast-iron-stove-design",
+    "name": "Cast Iron Stove Design",
+    "name_ru": "",
+    "item_type": "Design",
+    "rarity": "Legendary",
+    "value": null,
+    "stack_size": 1,
+    "ammo_type": "",
+    "icon_file": "assets/icons/cast-iron-stove-design.webp",
+    "variant_name": []
+  },
+  {
     "id": "castaway-outfit",
     "name": "Castaway (Outfit)",
     "name_ru": "",
@@ -3963,6 +4011,18 @@
     "ammo_type": "",
     "icon_file": "assets/icons/chemicals.webp",
     "price": 0.0083,
+    "variant_name": []
+  },
+  {
+    "id": "chicken-taunt-emote",
+    "name": "Chicken Taunt (Emote)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/chicken-taunt-emote.webp",
     "variant_name": []
   },
   {
@@ -5389,6 +5449,18 @@
     "variant_name": []
   },
   {
+    "id": "expired-override-code",
+    "name": "Expired Override Code",
+    "name_ru": "Устаревший код разблокировки",
+    "item_type": "Key",
+    "rarity": "",
+    "value": 100,
+    "stack_size": 1,
+    "ammo_type": "",
+    "icon_file": "assets/icons/expired-override-code.webp",
+    "variant_name": []
+  },
+  {
     "id": "expired-pasta",
     "name": "Expired Pasta",
     "name_ru": "Просроченные макароны",
@@ -5725,6 +5797,18 @@
     "ammo_type": "",
     "icon_file": "assets/icons/extended-shotgun-mag-iii-recipe.webp",
     "price": 2.98,
+    "variant_name": []
+  },
+  {
+    "id": "exuvia-stencil",
+    "name": "Exuvia Stencil",
+    "name_ru": "",
+    "item_type": "Stencil",
+    "rarity": "Legendary",
+    "value": 5000,
+    "stack_size": 1,
+    "ammo_type": "",
+    "icon_file": "assets/icons/exuvia-stencil.webp",
     "variant_name": []
   },
   {
@@ -6259,6 +6343,18 @@
     "stack_size": 3,
     "ammo_type": "",
     "icon_file": "assets/icons/frying-pan.webp",
+    "variant_name": []
+  },
+  {
+    "id": "fulgurite-stencil",
+    "name": "Fulgurite Stencil",
+    "name_ru": "",
+    "item_type": "Stencil",
+    "rarity": "Epic",
+    "value": 5000,
+    "stack_size": 1,
+    "ammo_type": "",
+    "icon_file": "assets/icons/fulgurite-stencil.webp",
     "variant_name": []
   },
   {
@@ -12589,6 +12685,18 @@
     "variant_name": []
   },
   {
+    "id": "new-year-oil-lamp-backpack-charm",
+    "name": "New Year Oil Lamp (Backpack Charm)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/new-year-oil-lamp-backpack-charm.webp",
+    "variant_name": []
+  },
+  {
     "id": "noisemaker",
     "name": "Noisemaker",
     "name_ru": "Шумелка",
@@ -12760,6 +12868,18 @@
     "variant_name": []
   },
   {
+    "id": "ornate-cottage-sofa-design",
+    "name": "Ornate Cottage Sofa Design",
+    "name_ru": "",
+    "item_type": "Design",
+    "rarity": "Epic",
+    "value": 5000,
+    "stack_size": 1,
+    "ammo_type": "",
+    "icon_file": "assets/icons/ornate-cottage-sofa-design.webp",
+    "variant_name": []
+  },
+  {
     "id": "ornate-den-bed-design",
     "name": "Ornate Den Bed Design",
     "name_ru": "Схема украшенной кровати рейдерской базы",
@@ -12921,6 +13041,18 @@
     "stack_size": 3,
     "ammo_type": "",
     "icon_file": "assets/icons/painted-box.webp",
+    "variant_name": []
+  },
+  {
+    "id": "pat-on-shoulder-emote",
+    "name": "Pat On Shoulder (Emote)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/pat-on-shoulder-emote.webp",
     "variant_name": []
   },
   {
@@ -13685,6 +13817,30 @@
     "stack_size": null,
     "ammo_type": "",
     "icon_file": "assets/icons/radio-renegade-outfit.webp",
+    "variant_name": []
+  },
+  {
+    "id": "ragno-helmet",
+    "name": "Ragno Helmet (Scrappy Outfit)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/ragno-helmet.webp",
+    "variant_name": []
+  },
+  {
+    "id": "ragno-outfit",
+    "name": "Ragno (Outfit)",
+    "name_ru": "",
+    "item_type": "Outfits",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/ragno-outfit.webp",
     "variant_name": []
   },
   {
@@ -14886,6 +15042,18 @@
     "variant_name": []
   },
   {
+    "id": "shepherd-outfit",
+    "name": "Shepherd (Outfit)",
+    "name_ru": "",
+    "item_type": "Outfits",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/shepherd-outfit.webp",
+    "variant_name": []
+  },
+  {
     "id": "sheriff-badge-backpack-charm",
     "name": "Sheriff Badge (Backpack Charm)",
     "name_ru": "",
@@ -15851,6 +16019,18 @@
     "variant_name": []
   },
   {
+    "id": "storm-hut-override-code",
+    "name": "Storm Hut Override Code",
+    "name_ru": "Код разблокировки укрытия от шторма",
+    "item_type": "Key",
+    "rarity": "Rare",
+    "value": 100,
+    "stack_size": 1,
+    "ammo_type": "",
+    "icon_file": "assets/icons/storm-hut-override-code.webp",
+    "variant_name": []
+  },
+  {
     "id": "straw",
     "name": "Straw (Scrappy Outfit)",
     "name_ru": "",
@@ -15860,6 +16040,18 @@
     "stack_size": null,
     "ammo_type": "",
     "icon_file": "assets/icons/straw.png",
+    "variant_name": []
+  },
+  {
+    "id": "straw-ram-backpack-attachment",
+    "name": "Straw Ram (Backpack Attachment)",
+    "name_ru": "",
+    "item_type": "Cosmetic",
+    "rarity": "",
+    "value": null,
+    "stack_size": null,
+    "ammo_type": "",
+    "icon_file": "assets/icons/straw-ram-backpack-attachment.webp",
     "variant_name": []
   },
   {
@@ -16598,6 +16790,18 @@
     "ammo_type": "",
     "icon_file": "assets/icons/tick-pod.webp",
     "price": 0.298,
+    "variant_name": []
+  },
+  {
+    "id": "tiger-iron-stencil",
+    "name": "Tiger Iron Stencil",
+    "name_ru": "",
+    "item_type": "Stencil",
+    "rarity": "Epic",
+    "value": 5000,
+    "stack_size": 1,
+    "ammo_type": "",
+    "icon_file": "assets/icons/tiger-iron-stencil.webp",
     "variant_name": []
   },
   {
