@@ -935,7 +935,7 @@
       "ramping damage",
       "bigger mag"
     ],
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1166,7 +1166,7 @@
     "amp_mods": [
       "slug rounds"
     ],
-    "price": 2.98,
+    "price": 1.98,
     "variant_name": []
   },
   {
@@ -1784,7 +1784,7 @@
       "more reload",
       "scoped"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -2198,7 +2198,7 @@
     "stack_size": 5,
     "ammo_type": "",
     "icon_file": "assets/icons/arc-powercell.webp",
-    "price": 0.0993,
+    "price": 0.4967,
     "variant_name": []
   },
   {
