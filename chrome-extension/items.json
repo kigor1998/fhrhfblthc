@@ -310,7 +310,7 @@
     "amp_mods": [
       "x rounds"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -325,7 +325,7 @@
     "icon_file": "assets/icons/amplified-aphelion.png",
     "amp_base": "aphelion",
     "amp_mods": [],
-    "price": 2.98,
+    "price": 4.98,
     "variant_name": []
   },
   {
@@ -607,7 +607,7 @@
     "icon_file": "assets/icons/amplified-burletta.png",
     "amp_base": "burletta",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -746,7 +746,7 @@
     "icon_file": "assets/icons/amplified-canto.png",
     "amp_base": "canto",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -798,7 +798,7 @@
       "incendiary rounds",
       "carbine conversion"
     ],
-    "price": 2.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -816,7 +816,7 @@
       "incendiary rounds",
       "sprint shooting"
     ],
-    "price": 2.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -833,7 +833,7 @@
     "amp_mods": [
       "sprint shooting"
     ],
-    "price": 2.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -935,7 +935,7 @@
       "ramping damage",
       "bigger mag"
     ],
-    "price": 2.98,
+    "price": 4.98,
     "variant_name": []
   },
   {
@@ -1114,7 +1114,7 @@
     "icon_file": "assets/icons/amplified-il-toro.png",
     "amp_base": "il toro",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1149,7 +1149,7 @@
       "more reload",
       "slug rounds"
     ],
-    "price": 2.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1166,7 +1166,7 @@
     "amp_mods": [
       "slug rounds"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1749,7 +1749,7 @@
     "icon_file": "assets/icons/amplified-renegade.png",
     "amp_base": "renegade",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1766,7 +1766,7 @@
     "amp_mods": [
       "more reload"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
