@@ -310,7 +310,7 @@
     "amp_mods": [
       "x rounds"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -471,7 +471,7 @@
       "charged burst",
       "incendiary rounds"
     ],
-    "price": 7.98,
+    "price": 6.98,
     "variant_name": []
   },
   {
@@ -746,7 +746,7 @@
     "icon_file": "assets/icons/amplified-canto.png",
     "amp_base": "canto",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1166,7 +1166,7 @@
     "amp_mods": [
       "slug rounds"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1734,7 +1734,7 @@
       "more reload",
       "incendiary rounds"
     ],
-    "price": 7.98,
+    "price": 6.98,
     "variant_name": []
   },
   {
@@ -1784,7 +1784,7 @@
       "more reload",
       "scoped"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
