@@ -21,7 +21,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/acoustic-guitar.webp",
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": [
       "Guitar"
     ]
@@ -293,7 +293,7 @@
     "amp_mods": [
       "anvil splitter"
     ],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -325,7 +325,7 @@
     "icon_file": "assets/icons/amplified-aphelion.png",
     "amp_base": "aphelion",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -342,7 +342,7 @@
     "amp_mods": [
       "bigger mag"
     ],
-    "price": 5.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -360,7 +360,7 @@
       "bigger mag",
       "charged burst"
     ],
-    "price": 6.98,
+    "price": 5.98,
     "variant_name": []
   },
   {
@@ -379,7 +379,7 @@
       "charged burst",
       "incendiary rounds"
     ],
-    "price": 9.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -398,7 +398,7 @@
       "charged burst",
       "increased burst"
     ],
-    "price": 9.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -418,7 +418,7 @@
       "increased burst",
       "incendiary rounds"
     ],
-    "price": 8.98,
+    "price": 5.98,
     "variant_name": []
   },
   {
@@ -453,7 +453,7 @@
     "amp_mods": [
       "charged burst"
     ],
-    "price": 4.98,
+    "price": 6.98,
     "variant_name": []
   },
   {
@@ -508,7 +508,7 @@
       "increased burst",
       "incendiary rounds"
     ],
-    "price": 8.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -525,7 +525,7 @@
     "amp_mods": [
       "incendiary rounds"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -557,7 +557,7 @@
     "amp_mods": [
       "bigger mag"
     ],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -574,7 +574,7 @@
     "amp_mods": [
       "semi auto"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -607,7 +607,7 @@
     "icon_file": "assets/icons/amplified-burletta.png",
     "amp_base": "burletta",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -624,7 +624,7 @@
     "amp_mods": [
       "burst fire"
     ],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -661,7 +661,7 @@
       "increased burst",
       "sprint shooting"
     ],
-    "price": 8.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -696,7 +696,7 @@
     "amp_mods": [
       "full auto"
     ],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -714,7 +714,7 @@
       "full auto",
       "sprint shooting"
     ],
-    "price": 1.98,
+    "price": 4.98,
     "variant_name": []
   },
   {
@@ -731,7 +731,7 @@
     "amp_mods": [
       "sprint shooting"
     ],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -763,7 +763,7 @@
     "amp_mods": [
       "carbine conversion"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -780,7 +780,7 @@
     "amp_mods": [
       "incendiary rounds"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -833,7 +833,7 @@
     "amp_mods": [
       "sprint shooting"
     ],
-    "price": 2.98,
+    "price": 5.98,
     "variant_name": []
   },
   {
@@ -848,7 +848,7 @@
     "icon_file": "assets/icons/amplified-equalizer.png",
     "amp_base": "equalizer",
     "amp_mods": [],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -865,7 +865,7 @@
     "amp_mods": [
       "anti weak point"
     ],
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -883,7 +883,7 @@
       "anti weak point",
       "bigger mag"
     ],
-    "price": 6.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -900,7 +900,7 @@
     "amp_mods": [
       "bigger mag"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -917,7 +917,7 @@
     "amp_mods": [
       "ramping damage"
     ],
-    "price": 4.98,
+    "price": 5.98,
     "variant_name": []
   },
   {
@@ -935,7 +935,7 @@
       "ramping damage",
       "bigger mag"
     ],
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -963,7 +963,7 @@
     "icon_file": "assets/icons/amplified-hairpin.png",
     "amp_base": "hairpin",
     "amp_mods": [],
-    "price": 3.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -980,7 +980,7 @@
     "amp_mods": [
       "incendiary rounds"
     ],
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -997,7 +997,7 @@
     "amp_mods": [
       "semi auto"
     ],
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1015,7 +1015,7 @@
       "semi auto",
       "sprint shooting"
     ],
-    "price": 6.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1032,7 +1032,7 @@
     "amp_mods": [
       "tracker rounds"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1064,7 +1064,7 @@
     "amp_mods": [
       "incendiary grenades"
     ],
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1082,7 +1082,7 @@
       "incendiary grenades",
       "mag reload"
     ],
-    "price": 6.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1099,7 +1099,7 @@
     "amp_mods": [
       "mag reload"
     ],
-    "price": 1.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1114,7 +1114,7 @@
     "icon_file": "assets/icons/amplified-il-toro.png",
     "amp_base": "il toro",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1131,7 +1131,7 @@
     "amp_mods": [
       "more reload"
     ],
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1181,7 +1181,7 @@
     "icon_file": "assets/icons/amplified-jupiter.png",
     "amp_base": "jupiter",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1198,7 +1198,7 @@
     "amp_mods": [
       "bigger mag"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1216,7 +1216,7 @@
       "bigger mag",
       "scoped"
     ],
-    "price": 7.98,
+    "price": 4.98,
     "variant_name": []
   },
   {
@@ -1235,7 +1235,7 @@
       "scoped",
       "ergonomic bolt"
     ],
-    "price": 8.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1253,7 +1253,7 @@
       "bigger mag",
       "ergonomic bolt"
     ],
-    "price": 6.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1270,7 +1270,7 @@
     "amp_mods": [
       "scoped"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1288,7 +1288,7 @@
       "scoped",
       "ergonomic bolt"
     ],
-    "price": 6.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1305,7 +1305,7 @@
     "amp_mods": [
       "ergonomic bolt"
     ],
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1337,7 +1337,7 @@
     "amp_mods": [
       "anti shield"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1372,7 +1372,7 @@
     "amp_mods": [
       "full auto"
     ],
-    "price": 1.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1389,7 +1389,7 @@
     "amp_mods": [
       "x rounds"
     ],
-    "price": 11.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1421,7 +1421,7 @@
     "amp_mods": [
       "anti weak point"
     ],
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1438,7 +1438,7 @@
     "amp_mods": [
       "ergonomic bolt"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1456,7 +1456,7 @@
       "ergonomic bolt",
       "anti weak point"
     ],
-    "price": 6.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1473,7 +1473,7 @@
     "amp_mods": [
       "tracker rounds"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1491,7 +1491,7 @@
       "tracker rounds",
       "ergonomic bolt"
     ],
-    "price": 6.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1506,7 +1506,7 @@
     "icon_file": "assets/icons/amplified-rascal.png",
     "amp_base": "rascal",
     "amp_mods": [],
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1523,7 +1523,7 @@
     "amp_mods": [
       "high velocity"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1541,7 +1541,7 @@
       "high velocity",
       "incendiary grenades"
     ],
-    "price": 11.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1578,7 +1578,7 @@
       "sprint shooting",
       "incendiary grenades"
     ],
-    "price": 8.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1595,7 +1595,7 @@
     "amp_mods": [
       "incendiary grenades"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1612,7 +1612,7 @@
     "amp_mods": [
       "sprint shooting"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1662,7 +1662,7 @@
     "amp_mods": [
       "incendiary rounds"
     ],
-    "price": 4.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1679,7 +1679,7 @@
     "amp_mods": [
       "more reload"
     ],
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1697,7 +1697,7 @@
       "more reload",
       "drum mag"
     ],
-    "price": 6.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1716,7 +1716,7 @@
       "drum mag",
       "incendiary rounds"
     ],
-    "price": 8.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1734,7 +1734,7 @@
       "more reload",
       "incendiary rounds"
     ],
-    "price": 6.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1749,7 +1749,7 @@
     "icon_file": "assets/icons/amplified-renegade.png",
     "amp_base": "renegade",
     "amp_mods": [],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1766,7 +1766,7 @@
     "amp_mods": [
       "more reload"
     ],
-    "price": 1.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1784,7 +1784,7 @@
       "more reload",
       "scoped"
     ],
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1801,7 +1801,7 @@
     "amp_mods": [
       "scoped"
     ],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -2262,7 +2262,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/archive-floor-lamp-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -2581,7 +2581,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/barstool-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -2749,7 +2749,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/battered-shelf-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -3045,7 +3045,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/blue-gate-cellar-key.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -3058,7 +3058,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/blue-gate-communication-tower-key.webp",
-    "price": 1.48,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -3071,7 +3071,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/blue-gate-confiscation-room-key.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -3084,7 +3084,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/blue-gate-village-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -3476,7 +3476,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/buried-city-hospital-key.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -3489,7 +3489,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/buried-city-jkv-employee-access-card.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -3502,7 +3502,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/buried-city-residential-master-key.webp",
-    "price": 1.48,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -3515,7 +3515,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/buried-city-town-hall-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": [
       "buried city town hall"
     ]
@@ -3640,7 +3640,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/cafeteria-table-design.png",
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -3973,7 +3973,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/chandelier-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -4059,7 +4059,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/clinic-medical-cabinet-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -4495,7 +4495,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/dam-control-center-tower-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": [
       "damn control tower keys",
       "Dam control tower keys",
@@ -4512,7 +4512,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/dam-controlled-access-zone-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": [
       "Dam Controlled Access Key"
     ]
@@ -4540,7 +4540,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/dam-surveillance-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -4553,7 +4553,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/dam-testing-annex-key.webp",
-    "price": 1.48,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -4870,7 +4870,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/diner-ceiling-lamp-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -4883,7 +4883,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/diner-cupboard-design.png",
-    "price": 4.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -4896,7 +4896,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/diner-shelf-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -4935,7 +4935,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/diner-table-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -5009,7 +5009,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/dolabra-blueprint.webp",
-    "price": 5.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -5261,7 +5261,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/emperor-gateway-conduit.png",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": [
       "Emperor Gateway Conduit Key",
       "Conduit Key",
@@ -5666,7 +5666,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/extended-light-mag-iii-recipe.webp",
-    "price": 6.98,
+    "price": 5.98,
     "variant_name": []
   },
   {
@@ -5731,7 +5731,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/extended-medium-mag-iii-blueprint.webp",
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -5845,7 +5845,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/faculty-closet-design.png",
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -6163,7 +6163,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/floor-lamp-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -6330,7 +6330,7 @@
     "stack_size": 5,
     "ammo_type": "",
     "icon_file": "assets/icons/fruit-mix.webp",
-    "price": 0.598,
+    "price": 0.298,
     "variant_name": []
   },
   {
@@ -10732,7 +10732,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/green-geometric-chair-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -10745,7 +10745,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/green-geometric-sofa-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -10758,7 +10758,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/green-lab-sofa-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -11141,7 +11141,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/hullcracker-blueprint.webp",
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -12557,7 +12557,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/multicolored-geometric-sofa-design.png",
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -12928,7 +12928,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/ornate-wardrobe-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -13089,7 +13089,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/patrol-car-key.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -13617,7 +13617,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/printed-lab-sofa-design.png",
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -14293,7 +14293,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/restaurant-table-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -14342,7 +14342,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-classifed-records-keycard.png",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -14355,7 +14355,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-crane-house-keycard.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -14368,7 +14368,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-hotel-keycard-no-102.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -14381,7 +14381,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-hotel-keycard-no-107.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -14394,7 +14394,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-hotel-keycard-no-113.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -14407,7 +14407,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-hotel-keycard-no-205.webp",
-    "price": 1.48,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -14420,7 +14420,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-hotel-keycard-no-208.webp",
-    "price": 5.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -14433,7 +14433,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/riven-tides-hotel-keycard-no-311.webp",
-    "price": 2.48,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -15588,7 +15588,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/spaceport-container-storage-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -15601,7 +15601,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/spaceport-ground-control-key.webp",
-    "price": 1.48,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -15838,7 +15838,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/stella-montis-archives-key.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -15851,7 +15851,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/stella-montis-assembly-admin-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": [
       "Stella Montis Admin Assembly Key"
     ]
@@ -15866,7 +15866,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/stella-montis-medical-storage-key.webp",
-    "price": 1.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -16076,7 +16076,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/study-armchair-design-res-armchair-01-a.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": [
       "Study Armchair (Legendary) Design"
     ]
@@ -16091,7 +16091,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/study-armchair-design-res-sofa-01-y150-a.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": [
       "Study Armchair (Uncommon) Design"
     ]
@@ -16210,7 +16210,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/sturdy-faculty-chair-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -16223,7 +16223,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/sturdy-faculty-table-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -16236,7 +16236,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/sturdy-lab-cabinet-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -16249,7 +16249,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/sturdy-lab-cabinet-wide-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -16275,7 +16275,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/sturdy-shelf-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -17091,7 +17091,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/tufted-sofa-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -17315,7 +17315,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/venetian-dresser-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -17625,7 +17625,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/warehouse-chair-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -17725,7 +17725,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/weather-station-chair-design.png",
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
