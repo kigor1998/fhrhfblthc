@@ -293,7 +293,7 @@
     "amp_mods": [
       "anvil splitter"
     ],
-    "price": 2.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -453,7 +453,7 @@
     "amp_mods": [
       "charged burst"
     ],
-    "price": 6.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -508,7 +508,7 @@
       "increased burst",
       "incendiary rounds"
     ],
-    "price": 3.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -624,7 +624,7 @@
     "amp_mods": [
       "burst fire"
     ],
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -714,7 +714,7 @@
       "full auto",
       "sprint shooting"
     ],
-    "price": 4.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -763,7 +763,7 @@
     "amp_mods": [
       "carbine conversion"
     ],
-    "price": 7.98,
+    "price": 4.98,
     "variant_name": []
   },
   {
@@ -780,7 +780,7 @@
     "amp_mods": [
       "incendiary rounds"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -833,7 +833,7 @@
     "amp_mods": [
       "sprint shooting"
     ],
-    "price": 5.98,
+    "price": 4.98,
     "variant_name": []
   },
   {
@@ -865,7 +865,7 @@
     "amp_mods": [
       "anti weak point"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -917,7 +917,7 @@
     "amp_mods": [
       "ramping damage"
     ],
-    "price": 5.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -935,7 +935,7 @@
       "ramping damage",
       "bigger mag"
     ],
-    "price": 2.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -963,7 +963,7 @@
     "icon_file": "assets/icons/amplified-hairpin.png",
     "amp_base": "hairpin",
     "amp_mods": [],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -980,7 +980,7 @@
     "amp_mods": [
       "incendiary rounds"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1015,7 +1015,7 @@
       "semi auto",
       "sprint shooting"
     ],
-    "price": 3.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -1064,7 +1064,7 @@
     "amp_mods": [
       "incendiary grenades"
     ],
-    "price": 7.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1082,7 +1082,7 @@
       "incendiary grenades",
       "mag reload"
     ],
-    "price": 7.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1216,7 +1216,7 @@
       "bigger mag",
       "scoped"
     ],
-    "price": 4.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1235,7 +1235,7 @@
       "scoped",
       "ergonomic bolt"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1270,7 +1270,7 @@
     "amp_mods": [
       "scoped"
     ],
-    "price": 7.98,
+    "price": 5.98,
     "variant_name": []
   },
   {
@@ -1355,7 +1355,7 @@
       "anti shield",
       "full auto"
     ],
-    "price": 6.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1389,7 +1389,7 @@
     "amp_mods": [
       "x rounds"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1421,7 +1421,7 @@
     "amp_mods": [
       "anti weak point"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1438,7 +1438,7 @@
     "amp_mods": [
       "ergonomic bolt"
     ],
-    "price": 7.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1456,7 +1456,7 @@
       "ergonomic bolt",
       "anti weak point"
     ],
-    "price": 7.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1716,7 +1716,7 @@
       "drum mag",
       "incendiary rounds"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -1766,7 +1766,7 @@
     "amp_mods": [
       "more reload"
     ],
-    "price": 2.98,
+    "price": 3.98,
     "variant_name": []
   },
   {
@@ -1784,7 +1784,7 @@
       "more reload",
       "scoped"
     ],
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -2224,7 +2224,7 @@
     "stack_size": 3,
     "ammo_type": "",
     "icon_file": "assets/icons/arc-thermo-lining.webp",
-    "price": 0.298,
+    "price": 0.745,
     "variant_name": []
   },
   {
@@ -3489,7 +3489,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/buried-city-jkv-employee-access-card.webp",
-    "price": 0.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -3640,7 +3640,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/cafeteria-table-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -3973,7 +3973,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/chandelier-design.png",
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -4183,7 +4183,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/combat-mk3-flanking.webp",
-    "price": 0.596,
+    "price": 0.796,
     "variant_name": []
   },
   {
@@ -4527,7 +4527,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/dam-staff-room-key.webp",
-    "price": 2.98,
+    "price": 0.98,
     "variant_name": []
   },
   {
@@ -4857,7 +4857,7 @@
     "stack_size": 3,
     "ammo_type": "",
     "icon_file": "assets/icons/differential-microphone.png",
-    "price": 0.298,
+    "price": 0.596,
     "variant_name": []
   },
   {
@@ -5009,7 +5009,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/dolabra-blueprint.webp",
-    "price": 3.98,
+    "price": 4.98,
     "variant_name": []
   },
   {
@@ -5666,7 +5666,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/extended-light-mag-iii-recipe.webp",
-    "price": 5.98,
+    "price": 6.98,
     "variant_name": []
   },
   {
@@ -5731,7 +5731,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/extended-medium-mag-iii-blueprint.webp",
-    "price": 2.98,
+    "price": 6.98,
     "variant_name": []
   },
   {
@@ -6176,7 +6176,7 @@
     "stack_size": 3,
     "ammo_type": "",
     "icon_file": "assets/icons/flow-controller.webp",
-    "price": 1.49,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -10732,7 +10732,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/green-geometric-chair-design.png",
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -11066,7 +11066,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/holly-bush-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
@@ -12928,7 +12928,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/ornate-wardrobe-design.png",
-    "price": 7.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -13089,7 +13089,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/patrol-car-key.webp",
-    "price": 0.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -15162,7 +15162,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/shotgun-choke-iii-recipe.webp",
-    "price": 3.98,
+    "price": 2.98,
     "variant_name": []
   },
   {
@@ -15251,7 +15251,7 @@
     "stack_size": 3,
     "ammo_type": "",
     "icon_file": "assets/icons/shredder-gyro.webp",
-    "price": 0.4967,
+    "price": 0.745,
     "variant_name": []
   },
   {
@@ -16502,7 +16502,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/tactical-mk-3-revival.webp",
-    "price": 0.596,
+    "price": 0.996,
     "variant_name": []
   },
   {
@@ -17828,7 +17828,7 @@
     "stack_size": 1,
     "ammo_type": "",
     "icon_file": "assets/icons/winter-table-design.png",
-    "price": 2.98,
+    "price": 7.98,
     "variant_name": []
   },
   {
